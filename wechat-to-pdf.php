@@ -110,7 +110,7 @@ body { font-family: "Arial Unicode MS", "Arial Unicode", "PingFang SC", sans-ser
 #js_content th { background:#EAF1F8; }
 #js_content pre { box-sizing:border-box; width:100%; max-width:100%; margin:4pt 0 9pt; padding:9pt; border:1pt solid #282C34; border-radius:2pt; background:#282C34!important; color:#E7EDF5!important; white-space:pre-wrap; overflow-wrap:anywhere; font:13pt/18pt Menlo,monospace; }
 #js_content pre code { background:transparent!important; color:inherit!important; font:inherit!important; }
-#js_content code,#js_content p span code { background:#E9EFF6; color:#34465E; font-family:Menlo,monospace!important; font-size:0.8em!important; line-height:0.8!important; }
+#js_content code,#js_content p span code { background:#1E293B!important; color:#FFFFFF!important; padding:2pt 5pt; border:1pt solid #0F172A; border-radius:3pt; font-weight:700!important; font-family:Menlo,monospace!important; font-size:0.72em!important; line-height:1!important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 #js_content pre code,#js_content pre span code { background:transparent!important; color:inherit!important; font:inherit!important; }
 #js_content a { color:#2872C9!important; text-decoration:none!important; }
 #js_content hr { margin:5pt 0 9pt; border:0; border-top:.55pt solid #D9E0EA; }
