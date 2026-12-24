@@ -91,26 +91,26 @@ function printableHtml(string $source, string $url, string $requestedTitle): str
 @page { size: 480pt 800pt; margin: 52pt 0 34pt; }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; background: #fff; color: #1C2633; }
-body { font-family: "Arial Unicode MS", "Arial Unicode", "PingFang SC", sans-serif; font-size: 17pt; line-height: 26pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.pdf-header { margin: 0 26pt 8pt; color: #10233B; text-align: center; font-size: 25pt; line-height: 33pt; font-weight: 600; overflow-wrap: anywhere; break-after: avoid-page; page-break-after: avoid; }
+body { font-family: "Arial Unicode MS", "Arial Unicode", "PingFang SC", sans-serif; font-size: 19pt; line-height: 26pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.pdf-header { margin: 0 26pt 8pt; color: #10233B; text-align: center; font-size: 27pt; line-height: 33pt; font-weight: 600; overflow-wrap: anywhere; break-after: avoid-page; page-break-after: avoid; }
 .pdf-header a { color: inherit; text-decoration: none; }
-#js_content { display:block!important; visibility:visible!important; opacity:1!important; width:auto!important; max-width:100%!important; margin:0!important; padding:0 26pt!important; color:#1C2633!important; font:17pt/26pt "Arial Unicode MS", "Arial Unicode", "PingFang SC", sans-serif!important; }
+#js_content { display:block!important; visibility:visible!important; opacity:1!important; width:auto!important; max-width:100%!important; margin:0!important; padding:0 26pt!important; color:#1C2633!important; font:19pt/26pt "Arial Unicode MS", "Arial Unicode", "PingFang SC", sans-serif!important; }
 #js_content > * { max-width:100%!important; }
-#js_content p { margin:0 0 11pt!important; font-size:17pt!important; line-height:26pt!important; color:#1C2633!important; }
+#js_content p { margin:0 0 11pt!important; font-size:19pt!important; line-height:26pt!important; color:#1C2633!important; }
 #js_content p span { font-size:inherit!important; line-height:inherit!important; color:inherit!important; }
-#js_content h1,#js_content h2,#js_content h3,#js_content h4 { margin:0 0 8pt!important; color:#142B47!important; font-size:21pt!important; line-height:29pt!important; font-weight:600!important; break-after:avoid-page; page-break-after:avoid; }
-#js_content h1 { font-size:18pt!important; line-height:25pt!important; font-weight:700!important; }
+#js_content h1,#js_content h2,#js_content h3,#js_content h4 { margin:0 0 8pt!important; color:#142B47!important; font-size:23pt!important; line-height:29pt!important; font-weight:600!important; break-after:avoid-page; page-break-after:avoid; }
+#js_content h1 { font-size:20pt!important; line-height:25pt!important; font-weight:700!important; }
 #js_content blockquote { margin:4pt 0 8pt!important; padding:4pt 6pt 2pt 10pt!important; border:0!important; border-left:2pt solid #5C92CC!important; background:#F2F6FA!important; color:#1C2633!important; }
-#js_content blockquote p { margin:0 0 4pt!important; font-size:16pt!important; line-height:24pt!important; }
-#js_content ul,#js_content ol { margin:0 0 8pt!important; padding-left:17pt!important; }
-#js_content li { margin:0 0 5pt!important; padding-left:0!important; }
+#js_content blockquote p { margin:0 0 4pt!important; font-size:18pt!important; line-height:24pt!important; }
+#js_content ul,#js_content ol { margin:0 0 8pt!important; padding-left:17pt!important;  }
+#js_content li { margin:0 0 5pt!important; padding-left:0!important; font-size:18pt!important; line-height:24pt!important; }
 #js_content img { display:block; max-width:100%!important; height:auto!important; margin:0 auto 6pt!important; break-inside:avoid; page-break-inside:avoid; }
-#js_content table { width:100%!important; max-width:100%!important; min-width:0!important; table-layout:fixed!important; border-collapse:collapse; font-size:12pt; line-height:17pt; }
+#js_content table { width:100%!important; max-width:100%!important; min-width:0!important; table-layout:fixed!important; border-collapse:collapse; font-size:14pt; line-height:17pt; }
 #js_content th,#js_content td { min-width:0!important; border:.4pt solid #D9E0EA; padding:4pt; overflow-wrap:anywhere; vertical-align:top; }
 #js_content th { background:#EAF1F8; }
-#js_content pre { box-sizing:border-box; width:100%; max-width:100%; margin:4pt 0 9pt; padding:9pt; border:1pt solid #282C34; border-radius:2pt; background:#282C34!important; color:#E7EDF5!important; white-space:pre-wrap; overflow-wrap:anywhere; font:13pt/18pt Menlo,monospace; }
+#js_content pre { box-sizing:border-box; width:100%; max-width:100%; margin:4pt 0 9pt; padding:9pt; border:1pt solid #282C34; border-radius:2pt; background:#282C34!important; color:#E7EDF5!important; white-space:pre-wrap; overflow-wrap:anywhere; font:15pt/18pt Menlo,monospace; }
 #js_content pre code { background:transparent!important; color:inherit!important; font:inherit!important; }
-#js_content code,#js_content p span code { background:#1E293B!important; color:#FFFFFF!important; padding:2pt 5pt; border:1pt solid #0F172A; border-radius:3pt; font-weight:700!important; font-family:Menlo,monospace!important; font-size:0.72em!important; line-height:1!important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+#js_content code,#js_content p span code { background:#1E293B!important; color:#FFFFFF!important; padding:2pt 5pt; border:1pt solid #0F172A; border-radius:3pt; font-weight:700!important; font-family:Menlo,monospace!important; font-size:0.84em!important; line-height:1!important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 #js_content pre code,#js_content pre span code { background:transparent!important; color:inherit!important; font:inherit!important; }
 #js_content a { color:#2872C9!important; text-decoration:none!important; }
 #js_content hr { margin:5pt 0 9pt; border:0; border-top:.55pt solid #D9E0EA; }
